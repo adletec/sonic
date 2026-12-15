@@ -1,4 +1,22 @@
 # Changelog
+## 1.6.1 (2026-12-15)
+### Summary
+This is a maintenance release to fix the README on nuget.org. It contains no changes to the library code.
+
+### Maintenance
+- Fix the README on nuget.org, which showed HTML tags as text.
+- Update NCalc to 6.1.1 in the benchmark project due to CVE-2026-55254. The NuGet package doesn't depend on NCalc and was never affected.
+
+## 1.6.0 (2025-08-28)
+### Summary
+This release contains no changes to the library code. It raises the minimum required .NET version and extends the documentation.
+
+### Changes
+- Raise the minimum target framework to .NET Standard 2.0, since some vulnerability scanners report false positives for projects targeting .NET Standard 1.6 (see #54 and #57). This can be a breaking change if you're on an older .NET version (e.g. .NET Core 1).
+
+### Maintenance
+- Document the handling of boolean logic (see #52).
+
 ## 1.5.0 (2024-02-09)
 ### Summary
 This release contains quoted string support and a fix for a bug in the operator precedence.
