@@ -9,11 +9,11 @@ namespace Adletec.Sonic.Benchmark.Executors.CrossFramework;
 /// </summary>
 public class NCalcBenchmarkExecutor : IBenchmarkExecutor
 {
-    private readonly EvaluateOptions Options;
+    private readonly ExpressionOptions Options;
 
     public NCalcBenchmarkExecutor()
     {
-        Options = EvaluateOptions.None;
+        Options = ExpressionOptions.None;
     }
 
     public NCalcBenchmarkExecutor(bool caseSensitive, bool interpreted, bool cached, bool optimize = false)
@@ -30,15 +30,15 @@ public class NCalcBenchmarkExecutor : IBenchmarkExecutor
 
         if (!caseSensitive)
         {
-            Options = EvaluateOptions.IgnoreCase;
+            Options = ExpressionOptions.IgnoreCaseAtBuiltInFunctions;
         }
         else if (!cached)
         {
-            Options = EvaluateOptions.NoCache;
+            Options = ExpressionOptions.NoCache;
         }
         else
         {
-            Options = EvaluateOptions.None;
+            Options = ExpressionOptions.None;
         }
     }
 
