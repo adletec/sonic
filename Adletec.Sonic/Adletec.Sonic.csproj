@@ -13,6 +13,7 @@
       sonic is a rapid evaluation engine for mathematical expressions. It can parse and execute strings containing mathematical expressions. It started as a fork of the dormant Jace.NET project.
     </Description>
     <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <RepositoryUrl>https://github.com/adletec/sonic</RepositoryUrl>
     <AssemblyName>Adletec.Sonic</AssemblyName>
     <RootNamespace>Adletec.Sonic</RootNamespace>
@@ -20,6 +21,7 @@
   </PropertyGroup>
   <ItemGroup>
 	  <None Include="..\README.md" Pack="true" PackagePath="\"/>
+	  <None Include="..\LICENSE.md" Pack="true" PackagePath="\"/>
 	  <None Include="..\.resources\adletec_sonic_logo_64x64.png" Pack="true" PackagePath="\"/>
   </ItemGroup>
 </Project>
